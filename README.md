@@ -67,21 +67,8 @@
 | **MediAssist** | SVC-based disease prediction app — Flask backend, symptom-based diagnosis with precaution/diet/workout output |
 | **Low-Power VLSI Design Techniques** | Academic project report and presentation covering DVFS, clock gating, power gating, MTCMOS, and adiabatic logic |
 
-*(Replace the SecureAccess-System link above with your actual repo URL once uploaded.)*
-
 ---
 
-### 📊 GitHub Stats
-
-![](https://github-readme-stats.vercel.app/api?username=your-username&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=your-username&theme=tokyonight&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=your-username&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
-### 📈 Contribution Graph
-
-![](https://github-readme-activity-graph.vercel.app/graph?username=your-username&theme=tokyo-night&hide_border=false)
-
----
 
 ### 🌐 Connect with Me
 
