@@ -62,7 +62,7 @@
 
 | Project | Description |
 |---|---|
-| **[SecureAccess-System v2](https://github.com/your-username/SmartLock-AdminGuest)** | Arduino smart lock with Admin/Guest role-based access, EEPROM persistence, tamper-alarm escalation, and hardware factory reset |
+| **[SecureAccess-System v2]([https://github.com/your-username/SmartLock-AdminGuest](https://github.com/soumyadeep-polley/Secure_access_system))** | Arduino smart lock with Admin/Guest role-based access, EEPROM persistence, tamper-alarm escalation, and hardware factory reset |
 | **WhatsApp Chat Analyzer** | Streamlit app analyzing WhatsApp chat exports, deployed live on Render |
 | **MediAssist** | SVC-based disease prediction app — Flask backend, symptom-based diagnosis with precaution/diet/workout output |
 | **Low-Power VLSI Design Techniques** | Academic project report and presentation covering DVFS, clock gating, power gating, MTCMOS, and adiabatic logic |
