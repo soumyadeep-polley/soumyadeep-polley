@@ -37,7 +37,7 @@
 
 **Embedded / Hardware / VLSI**
 <p align="left">
-<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
+<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white"/>
 <img src="https://img.shields.io/badge/Verilog-1E90FF?style=for-the-badge&logo=v&logoColor=white"/>
 </p>
